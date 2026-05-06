@@ -1,0 +1,5 @@
+# Add your ASINs here, one per line.
+# Lines starting with # are ignored.
+B071JM699P
+B074DZ6NJB
+B073Q9PSWD

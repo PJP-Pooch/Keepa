@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:andrewkushnerov.medium.com)",
+      "Bash(npm install *)",
+      "Bash(timeout 90 tail -f \"C:/Users/phill/AppData/Local/Temp/claude/C--Users-phill-OneDrive-Desktop-SEO-Tools-Keepa/8369757a-31cf-47c5-a915-3804c02caad4/tasks/bxp23sjd2.output\")"
+    ]
+  }
+}
